@@ -1,0 +1,7 @@
+interface:
+  display_name: "OCR To Office"
+  short_description: "Convert images into editable Word and Excel files"
+  default_prompt: "Use $ocr-to-office to OCR this image or scan into editable Word and Excel files."
+
+policy:
+  allow_implicit_invocation: true
